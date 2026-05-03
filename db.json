@@ -1,5 +1,5 @@
 {
-    "courses":[
+    "courses" : [
   {
     "id": 1,
     "title": "Complete Web Development Bootcamp",
@@ -19,7 +19,7 @@
     "rating": 4.9,
     "level": "Intermediate",
     "description": "Design modern and user-friendly interfaces.",
-    "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a",
+    "image":"https://www.creativeitinstitute.com/images/course/course_1768474919.jpg",
     "category": "Design"
   },
   {
@@ -41,7 +41,7 @@
     "rating": 4.9,
     "level": "Advanced",
     "description": "Master closures, async JS, and deep concepts.",
-    "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+    "image": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20201028214738/7-JavaScript-Concepts-That-Every-Developer-Must-Know.jpg",
     "category": "Development"
   },
   {
@@ -65,6 +65,44 @@
     "description": "Learn how to start freelancing and grow your career.",
     "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
     "category": "Career"
+  }
+],
+    "instructors": [
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "Web Developer",
+    "rating": 4.9,
+    "image": "https://i.pravatar.cc/150?img=12",
+    "experience": "5 years",
+    "students": 1200
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "role": "Designer",
+    "rating": 4.8,
+    "image": "https://i.pravatar.cc/150?img=32",
+    "experience": "4 years",
+    "students": 980
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "role": "Marketer",
+    "rating": 4.7,
+    "image": "https://i.pravatar.cc/150?img=45",
+    "experience": "6 years",
+    "students": 1500
+  },
+  {
+    "id": 4,
+    "name": "Emily Clark",
+    "role": "UI Expert",
+    "rating": 4.6,
+    "image": "https://i.pravatar.cc/150?img=5",
+    "experience": "3 years",
+    "students": 750
   }
 ]
 }
